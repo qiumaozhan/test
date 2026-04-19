@@ -20,6 +20,7 @@
 #include "main.h"
 #include "stm32f1xx_hal_gpio.h"
 
+
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
@@ -97,7 +98,7 @@ int main(void)
   {
     HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_6);
     HAL_Delay(500);
-    
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
