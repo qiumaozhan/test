@@ -97,6 +97,7 @@ int main(void)
   {
     HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_6);
     HAL_Delay(500);
+    
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
